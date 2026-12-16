@@ -1,0 +1,13 @@
+# BIG-IP archives and diagnostics: may contain secrets
+*.ucs
+*.qkview
+*.scf
+# Keys and license
+*.key
+*.pem
+*.p12
+*.pfx
+bigip.license
+# OS files
+.DS_Store
+Thumbs.db
